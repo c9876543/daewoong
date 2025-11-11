@@ -1,0 +1,5 @@
+{
+  "devDependencies": {
+    "postcss-sorting": "^9.1.0"
+  }
+}
